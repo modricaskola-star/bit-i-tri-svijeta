@@ -1,0 +1,17 @@
+name: bit_i_tri_svijeta
+description: Edukativna igrica iz informatike - algoritmi, binarni brojevi i logička kola.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^9.0.0
+  material_ui: ^1.14.0
+  shared_preferences: ^2.5.0
+
+flutter:
+  uses-material-design: true
